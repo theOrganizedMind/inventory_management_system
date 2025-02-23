@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Gloves",
+        "quantity": 6,
+        "price": 4.99,
+        "website": "https://www.examplesupplyco.com/",
+        "category": "PPE"
+    },
+    {
+        "name": "Safety Glasses",
+        "quantity": 32,
+        "price": 7.99,
+        "website": "https://www.examplesupplyco.com/",
+        "category": "PPE"
+    },
+    {
+        "name": "12\" Saw Blades",
+        "quantity": 100,
+        "price": 13.99,
+        "website": "https://www.supplyco.com/",
+        "category": "Blades"
+    }
+]
