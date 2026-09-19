@@ -95,6 +95,11 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### Step 4: Install Test Dependencies
+```bash
+pip install -r requirements-dev.txt
+```
+
 ---
 
 ## Usage
@@ -103,6 +108,29 @@ pip install -r requirements.txt
 ```bash
 python inventory_management_system.py
 ```
+
+---
+
+## Testing
+
+This repository uses `pytest` for unit tests.
+
+### Run All Tests
+```bash
+python -m pytest -q
+```
+
+### Run One Test File
+```bash
+python -m pytest -q tests/test_inventory_management_system.py
+```
+
+### What Is Covered
+- JSON read/write behavior and data normalization in the inventory app
+- URL and numeric input helper validation
+- PostgreSQL wrapper behavior with mocked DB connections
+
+The tests are isolated and do not require a running PostgreSQL instance.
 
 ### Using the GUI
 The application provides an intuitive interface with the following operations:
