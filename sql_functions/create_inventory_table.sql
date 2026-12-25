@@ -7,6 +7,9 @@ CREATE TABLE inventory (
     category VARCHAR(255) NOT NULL
 );
 
+ALTER TABLE inventory ADD COLUMN IF NOT EXISTS reorder_amount
+    INT NOT NULL DEFAULT 10 CHECK (reorder_amount >= 0);
+
 /*INSERT INTO inventory (
 	product_name,
 	quantity,

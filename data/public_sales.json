@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Gloves",
+        "date": "02-20-2025",
+        "quantity": 12,
+        "category": "PPE"
+    },
+    {
+        "name": "Safety Glasses",
+        "date": "02-24-2025",
+        "quantity": 20,
+        "category": "PPE"
+    },
+    {
+        "name": "Gloves",
+        "date": "03-01-2025",
+        "quantity": 30,
+        "category": "PPE"
+    },
+    {
+        "name": "Orbit Tape Measure",
+        "date": "03-03-2025",
+        "quantity": 7,
+        "category": "Tools"
+    },
+    {
+        "name": "12\" Saw Blades",
+        "date": "03-05-2025",
+        "quantity": 16,
+        "category": "Blades"
+    }
+]

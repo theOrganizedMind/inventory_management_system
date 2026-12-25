@@ -3,6 +3,8 @@
 /excel_files
 /txt_files
 /json_files
+/data/public_config.json
+/data/*.tmp
 /ignore
 
 # Files to ignore
@@ -12,6 +14,7 @@ commit_message.txt
 # Project Data files
 *.xlsx
 *.csv
+NOTEBOOK_LAYOUT_README.md
 
 # Project-wide
 .DS_Store

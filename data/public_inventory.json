@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Gloves",
+        "reorder_amount": 12,
+        "quantity": 6,
+        "price": 4.99,
+        "website": "https://example.com/gloves",
+        "category": "PPE"
+    },
+    {
+        "name": "Safety Glasses",
+        "reorder_amount": 20,
+        "quantity": 32,
+        "price": 7.99,
+        "website": "https://example.com/glasses",
+        "category": "PPE"
+    },
+    {
+        "name": "12\" Saw Blades",
+        "reorder_amount": 25,
+        "quantity": 100,
+        "price": 13.99,
+        "website": "https://example.com/blades",
+        "category": "Blades"
+    },
+    {
+        "name": "Orbit Tape Measure",
+        "reorder_amount": 20,
+        "quantity": 18,
+        "price": 11.50,
+        "website": "https://example.com/orbit",
+        "category": "Tools"
+    },
+    {
+        "name": "Nimbus Ear Plugs",
+        "reorder_amount": 8,
+        "quantity": 0,
+        "price": 2.25,
+        "website": "",
+        "category": "PPE"
+    },
+    {
+        "name": "Cobalt Claw Hammer",
+        "reorder_amount": 10,
+        "quantity": 10,
+        "price": 18.95,
+        "website": "",
+        "category": "Tools"
+    }
+]

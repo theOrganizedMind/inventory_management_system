@@ -6,6 +6,7 @@ class DummyCursor:
         self.rows = rows or []
         self.description = description or []
         self.executed = []
+        self.rowcount = 1
 
     def __enter__(self):
         return self
@@ -18,6 +19,9 @@ class DummyCursor:
 
     def fetchall(self):
         return self.rows
+
+    def fetchone(self):
+        return self.rows[0] if self.rows else None
 
 
 class DummyConnection:
@@ -93,3 +97,14 @@ def test_is_database_available_false_when_connection_fails(monkeypatch):
     monkeypatch.setattr(postgresql, "get_db_connection", _raise_db_error)
 
     assert postgresql.is_database_available() is False
+
+
+def test_stock_and_sale_use_one_connection_with_bound_values(monkeypatch):
+    cursor = DummyCursor(rows=[(17, 8, 3.25)])
+    conn = DummyConnection(cursor)
+    connections = iter([conn])
+    monkeypatch.setattr(postgresql, "get_db_connection", lambda: next(connections))
+    name = "Builder's square"
+    postgresql.record_stock_change(name, 3, "Tools")
+    assert [params for _, params in cursor.executed] == [(name,), (5, 17), (name, 3, "Tools")]
+    assert all(name not in query for query, _ in cursor.executed)
